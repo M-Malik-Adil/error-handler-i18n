@@ -1,0 +1,6 @@
+{
+ 
+    "USER_NOT_FOUND": "Usuario no encontrado",
+    "INVALID_CREDENTIALS": "Credenciales inválidas",
+    "INTERNAL_ERROR": "Error interno del servidor"
+ }
